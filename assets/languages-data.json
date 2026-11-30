@@ -1,11 +1,11 @@
 {
-  "updated_on": "2026-11-29",
-  "total_bytes": 614089,
+  "updated_on": "2026-11-30",
+  "total_bytes": 617333,
   "repositories": [
     {
       "repo": "rs-an/DevNotes",
       "languages": {
-        "Swift": 237919,
+        "Swift": 241163,
         "Shell": 9942,
         "Python": 2038
       }
@@ -63,50 +63,50 @@
   "languages": [
     {
       "name": "Swift",
-      "bytes": 476203,
-      "percent": 77.54625143912365,
+      "bytes": 479447,
+      "percent": 77.66424279926717,
       "color": "#F05138"
     },
     {
       "name": "Python",
       "bytes": 63851,
-      "percent": 10.39767851239804,
+      "percent": 10.343040142030315,
       "color": "#3572A5"
     },
     {
       "name": "JavaScript",
       "bytes": 34104,
-      "percent": 5.553592394587755,
+      "percent": 5.52440903045844,
       "color": "#f1e05a"
     },
     {
       "name": "Shell",
       "bytes": 17586,
-      "percent": 2.8637542766602233,
+      "percent": 2.8487056418496985,
       "color": "#89e051"
     },
     {
       "name": "CSS",
       "bytes": 15990,
-      "percent": 2.603857095632718,
+      "percent": 2.590174184759279,
       "color": "#663399"
     },
     {
       "name": "HTML",
       "bytes": 6071,
-      "percent": 0.988618913545105,
+      "percent": 0.9834238571403117,
       "color": "#e34c26"
     },
     {
       "name": "Dockerfile",
       "bytes": 263,
-      "percent": 0.04282766830215164,
+      "percent": 0.04260261479622829,
       "color": "#384d54"
     },
     {
       "name": "C",
       "bytes": 21,
-      "percent": 0.0034196997503619184,
+      "percent": 0.0034017296985581528,
       "color": "#555555"
     }
   ]
